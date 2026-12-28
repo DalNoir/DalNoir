@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=190&section=header&text=DalNoir&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Daniel%20Casas%20Soto&descAlignY=58&descSize=20" alt="DalNoir · Daniel Casas Soto" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:7c3aed&height=190&section=header&text=Syzigus&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Daniel%20Casas%20Soto&descAlignY=58&descSize=20" alt="Syzigus · Daniel Casas Soto" width="100%" />
 
 **Ingeniería de Software + Marketing**<br>
 Datos, código y herramientas que le sirven a alguien.
